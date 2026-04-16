@@ -1,0 +1,20 @@
+{
+  "name": "loja-carros-exoticos",
+  "version": "1.0.0",
+  "description": "Servidor Express para uma loja de carros exóticos, seguindo os requisitos da prova N1.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "node.js",
+    "carros-exoticos",
+    "loja"
+  ],
+  "author": "Manus AI",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
